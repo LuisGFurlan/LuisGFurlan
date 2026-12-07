@@ -1,7 +1,7 @@
- 
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f172a,100:1e40af&section=header" width="100%" />
-  
+
   <h1>Luis Gustavo Furlan</h1>
   <h3>Quality Assurance | Software Development Student</h3>
 
@@ -24,15 +24,20 @@
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,ts,js,sql" />
+<img src="https://skillicons.dev/icons?i=java,ts,js,mysql" />
 
 **Development**
 
-<img src="https://skillicons.dev/icons?i=spring,vue,flutter,mysql" />
+<img src="https://skillicons.dev/icons?i=spring,vue,flutter" />
 
 **Quality Assurance & Tools**
 
-<img src="https://skillicons.dev/icons?i=postman,jira,git,github,linux,docker" />
+<img src="https://img.shields.io/badge/Postman-334155?style=flat-square&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Jira-334155?style=flat-square&logo=jira&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white" />
 
 </div>
 
@@ -42,13 +47,13 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/luisgfurlan">
-    <img src="https://img.shields.io/badge/LinkedIn-1e40af?style=flat-square&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-1e40af?style=flat-square" alt="LinkedIn"/>
   </a>
   <a href="https://www.instagram.com/gustav.furlan/">
-    <img src="https://img.shields.io/badge/Instagram-334155?style=flat-square&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-334155?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="mailto:furlanluisgustavo03@gmail.com">
-    <img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </div>
 
